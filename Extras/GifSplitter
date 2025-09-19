@@ -1,0 +1,5 @@
+from PIL import Image
+img = Image.open('brazil-dance-dog.gif')
+for i in range(img.n_frames):
+    img.seek(i)
+    img.save(f'frame_{i:03d}.png')
